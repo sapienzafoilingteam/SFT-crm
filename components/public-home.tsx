@@ -13,13 +13,12 @@ export function PublicHome() {
   return <main className="public-home" id="public-main">
     <header className="public-header">
       <Link href="/" className="public-brand" aria-label="Sapienza Foiling Team · Workspace"><img src="/logo.svg" width="50" height="50" alt="" /><span>SAPIENZA<small>FOILING TEAM / WORKSPACE</small></span></Link>
-      <nav aria-label="Navigazione homepage"><a href="#workspace">Il workspace</a><Link href="/accesso" className="public-access">Accedi al CRM <ArrowUpRight size={17} /></Link></nav>
     </header>
     <section className="public-hero" aria-labelledby="public-title">
       <div className="public-hero-copy"><p className="public-eyebrow"><span /> Lo spazio di lavoro della squadra</p>
         <h1 id="public-title">Dietro la barca,<br />il lavoro di una <em>squadra.</em></h1>
         <p className="public-lead">Reparti, attività e documenti del Sapienza Foiling Team. Uno spazio condiviso per organizzare il lavoro, dalla progettazione alle prossime scadenze.</p>
-        <div className="public-hero-actions"><Link href="/accesso" className="public-access public-access-primary">Entra nel workspace <ArrowRight size={18} /></Link><a href="#workspace" className="public-text-link">Scopri come è organizzato <ArrowUpRight size={16} /></a></div>
+        <div className="public-hero-actions"><Link href="/accesso" className="public-access public-access-primary">Accedi <ArrowRight size={18} /></Link><Link href="/accesso?registrati" className="public-access">Registrati <ArrowRight size={18} /></Link><a href="#workspace" className="public-text-link">Scopri come è organizzato <ArrowUpRight size={16} /></a></div>
         <p className="public-access-note"><ShieldCheck size={16} /> Accesso riservato ai membri invitati dal team.</p>
       </div>
       <figure className="public-hero-visual"><Image src="/images/home/vertical-rig.webp" alt="La barca del Sapienza Foiling Team in acqua, con la vela e i loghi del team." fill sizes="(max-width: 700px) 100vw, 47vw" preload className="public-hero-photo" /><figcaption><span>SAPIENZA FOILING TEAM</span><strong>Dalla progettazione all’acqua.</strong><small>Foto © Emma Bortoluzzi · SuMoth Challenge 2026</small></figcaption></figure>
@@ -37,7 +36,7 @@ export function PublicHome() {
       <p>I dati vengono usati per queste funzionalità: non vengono venduti, utilizzati per pubblicità o per addestrare modelli di intelligenza artificiale.</p>
       <Link href="/privacy-policy" className="public-text-link">Leggi come vengono trattati i dati <ArrowUpRight size={16} /></Link>
     </div></section>
-    <section className="public-entry" aria-labelledby="entry-title"><div><ShieldCheck size={23} /><h2 id="entry-title">Hai un account del team?</h2><p>Accedi con le credenziali del tuo invito. Se non hai ancora un account, contatta il responsabile del team.</p></div><Link href="/accesso" className="public-access public-access-primary">Accedi al CRM <ArrowRight size={18} /></Link></section>
+    <section className="public-entry" aria-labelledby="entry-title"><div><ShieldCheck size={23} /><h2 id="entry-title">Hai un account del team?</h2><p>Accedi con le credenziali del tuo invito. Se non hai ancora un account, contatta il responsabile del team.</p></div><div className="public-entry-actions"><Link href="/accesso" className="public-access public-access-primary">Accedi <ArrowRight size={18} /></Link><Link href="/accesso?registrati" className="public-access">Registrati <ArrowRight size={18} /></Link></div></section>
     <footer><div><strong>Sapienza Foiling Team</strong><p>Questa presentazione e le informazioni sulla privacy sono pubbliche. Dati operativi, documenti e candidature richiedono un account invitato.</p></div><div><LegalLinks /><a className="public-contact" href="mailto:sapienzafoilingteam@gmail.com"><Mail size={15} />sapienzafoilingteam@gmail.com</a><a className="public-text-link" href="https://sapienzafoilingteam.com" target="_blank" rel="noreferrer">Sito del team <ArrowUpRight size={15} /></a></div></footer>
   </main>;
 }

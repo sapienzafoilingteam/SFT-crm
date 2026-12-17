@@ -123,6 +123,10 @@ export function AuthPanel({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
+  // Il pulsante "Registrati" della home apre /accesso?registrati direttamente sulla registrazione.
+  useEffect(() => {
+    if (!setup && new URLSearchParams(window.location.search).has("registrati")) setRegister(true);
+  }, [setup]);
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
     if (busy || !supabase) return;
@@ -264,7 +268,7 @@ export function AuthPanel({
             ? "Inserisci l’email del tuo account."
             : register
               ? gateToken
-                ? "Crea il tuo account personale. Dopo la conferma dell’email potrai accedere."
+                ? "Crea il tuo account personale."
                 : "La registrazione è riservata ai membri del team. Inserisci la password del team per continuare."
               : "Accedi con email e password personali."}
       </p>

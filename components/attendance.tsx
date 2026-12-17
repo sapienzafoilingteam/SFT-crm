@@ -198,9 +198,7 @@ export function AttendanceView() {
             </tr></tfoot>
           </table>
         </div>
-        <p className="attendance-note attendance-sheet-note"><UserCheck size={13} />{powers
-          ? 'Ognuno parte assente. Con i poteri del Team Captain puoi segnare o togliere la presenza da qui con un clic, anche per chi non ha ancora un account: quando si registra con quel nome, le presenze passano al suo account.'
-          : 'Ognuno parte assente: diventa presente quando la presenza viene segnata nella sezione del suo reparto.'}</p>
+        {!powers && <p className="attendance-note attendance-sheet-note"><UserCheck size={13} />Ognuno parte assente: diventa presente quando la presenza viene segnata nella sezione del suo reparto.</p>}
       </section>}
   </div>;
 }
